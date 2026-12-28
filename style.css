@@ -1,0 +1,75 @@
+    font-family: Arial, sans-serif;
+    margin: 20px;
+header {
+    background-color: #4e342e;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    padding: 20px;
+    border: 1px solid #ccc;
+}
+
+.card {
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    overflow: hidden;
+}
+
+.card h3 {
+    background-color: #efe3d8;
+    color: #4e342e;
+    margin: 0;
+    padding: 15px;
+}
+
+.card p {
+    margin: 0;
+    padding: 10px;
+    colo…    font-family: Arial, sans-serif;
+    margin: 20px;
+}
+
+header {
+    background-color: #4e342e;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    padding: 20px;
+    border: 1px solid #ccc;
+.card {
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    overflow: hidden;
+}
+
+.card h3 {
+    background-color: #efe3d8;
+    color: #4e342e;
+    margin: 0;
+    padding: 15px;
+}
+
+.card p {
+    margin: 0;
+    padding: 10px;
+    colo…
